@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>🦀 国内主流 Claw 类 AI 智能体横评 2026</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<!-- ===== HERO ===== -->
+<header class="hero">
+  <div class="hero-inner">
+    <div class="hero-badge">2026 · 3月版</div>
+    <h1>🦀 国内主流 <span class="accent">Claw</span> 类 AI 智能体横评</h1>
+    <p class="hero-sub">基于 OpenClaw 生态封装的 9 款产品 · 多维度深度对比</p>
+    <div class="hero-tags">
+      <span>QClaw</span><span>WorkBuddy</span><span>悟空</span><span>ArkClaw</span>
+      <span>Loomy</span><span>miclaw</span><span>小艺Claw</span><span>Kimi Claw</span><span>Molili</span>
+    </div>
+  </div>
+</header>
+
+<!-- ===== NAV TABS ===== -->
+<nav class="tab-nav" id="tabNav">
+  <button class="tab-btn active" data-tab="overview">📊 总览对比</button>
+  <button class="tab-btn" data-tab="cards">🃏 产品卡片</button>
+  <button class="tab-btn" data-tab="radar">🕸️ 能力雷达</button>
+  <button class="tab-btn" data-tab="insight">💡 深度洞察</button>
+</nav>
+
+<!-- ===== MAIN ===== -->
+<main class="container">
+
+  <!-- ======== TAB: OVERVIEW ======== -->
+  <section class="tab-panel active" id="tab-overview">
+    <div class="section-title">
+      <h2>多维度对比总览</h2>
+      <p>点击列标题可排序，点击行可查看详情</p>
+    </div>
+
+    <!-- Filter bar -->
+    <div class="filter-bar">
+      <label>筛选部署方式：</label>
+      <button class="filter-btn active" data-filter="all">全部</button>
+      <button class="filter-btn" data-filter="local">本地部署</button>
+      <button class="filter-btn" data-filter="cloud">云端/SaaS</button>
+      <button class="filter-btn" data-filter="hybrid">混合部署</button>
+      <button class="filter-btn" data-filter="system">系统级</button>
+    </div>
+
+    <div class="table-wrap">
+      <table class="compare-table" id="compareTable">
+        <thead>
+          <tr>
+            <th class="sticky-col">产品</th>
+            <th>发布厂商</th>
+            <th>部署方式</th>
+            <th>核心定位</th>
+            <th>主要入口</th>
+            <th>关键特色</th>
+            <th>安全机制</th>
+            <th>适用人群</th>
+            <th>综合评分</th>
+          </tr>
+        </thead>
+        <tbody id="tableBody">
+          <!-- JS 渲染 -->
+        </tbody>
+      </table>
+    </div>
+
+    <!-- Score legend -->
+    <div class="legend">
+      <span>评分维度：</span>
+      <span class="dot dot-green"></span>易用性
+      <span class="dot dot-blue"></span>功能深度
+      <span class="dot dot-orange"></span>安全性
+      <span class="dot dot-purple"></span>生态整合
+    </div>
+  </section>
+
+  <!-- ======== TAB: CARDS ======== -->
+  <section class="tab-panel" id="tab-cards">
+    <div class="section-title">
+      <h2>产品深度卡片</h2>
+      <p>每款产品的完整画像，包含使用心得与避坑建议</p>
+    </div>
+    <div class="cards-grid" id="cardsGrid">
+      <!-- JS 渲染 -->
+    </div>
+  </section>
+
+  <!-- ======== TAB: RADAR ======== -->
+  <section class="tab-panel" id="tab-radar">
+    <div class="section-title">
+      <h2>能力雷达图</h2>
+      <p>六维能力可视化对比，点击产品名称切换显示</p>
+    </div>
+    <div class="radar-layout">
+      <div class="radar-selector" id="radarSelector">
+        <!-- JS 渲染 -->
+      </div>
+      <div class="radar-canvas-wrap">
+        <canvas id="radarCanvas" width="480" height="480"></canvas>
+        <div class="radar-legend" id="radarLegend"></div>
+      </div>
+    </div>
+    <div class="radar-dims">
+      <div class="dim-item"><span class="dim-dot" style="background:#6366f1"></span>易用性</div>
+      <div class="dim-item"><span class="dim-dot" style="background:#06b6d4"></span>功能深度</div>
+      <div class="dim-item"><span class="dim-dot" style="background:#10b981"></span>安全性</div>
+      <div class="dim-item"><span class="dim-dot" style="background:#f59e0b"></span>生态整合</div>
+      <div class="dim-item"><span class="dim-dot" style="background:#ef4444"></span>企业适配</div>
+      <div class="dim-item"><span class="dim-dot" style="background:#8b5cf6"></span>个人体验</div>
+    </div>
+  </section>
+
+  <!-- ======== TAB: INSIGHT ======== -->
+  <section class="tab-panel" id="tab-insight">
+    <div class="section-title">
+      <h2>深度洞察 · 选型指南</h2>
+      <p>三大维度拆解，帮你快速找到最适合的产品</p>
+    </div>
+
+    <div class="insight-grid">
+
+      <div class="insight-card">
+        <div class="insight-icon">🚪</div>
+        <h3>入口之争</h3>
+        <div class="insight-body">
+          <div class="camp">
+            <div class="camp-label tencent">腾讯系</div>
+            <p><strong>QClaw / WorkBuddy</strong> — 最大护城河是微信与企业微信。国民级社交软件实现了最便捷的"遥控"体验，扫码即用，无需额外学习成本。</p>
+          </div>
+          <div class="camp">
+            <div class="camp-label alibyte">阿里 & 字节</div>
+            <p><strong>悟空 / ArkClaw</strong> — 死守钉钉和飞书的企业工作流，强调在办公软件内部闭环完成任务，适合已深度使用这两款产品的团队。</p>
+          </div>
+          <div class="camp">
+            <div class="camp-label hardware">硬件厂商</div>
+            <p><strong>miclaw / 小艺Claw</strong> — 操作系统底层路线，不依赖第三方 IM，直接控制系统硬件和应用，适合生活场景和深度自动化。</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="insight-card">
+        <div class="insight-icon">🔐</div>
+        <h3>安全策略分层</h3>
+        <div class="insight-body">
+          <div class="security-tier tier-personal">
+            <div class="tier-label">个人信任模型</div>
+            <div class="tier-products">QClaw · Loomy · miclaw</div>
+            <p>假设用户是可信的，侧重方便和快速响应。适合个人用户，无需繁琐审批流程。</p>
+          </div>
+          <div class="security-tier tier-enterprise">
+            <div class="tier-label">企业风控模型</div>
+            <div class="tier-products">悟空 · WorkBuddy</div>
+            <p>引入沙箱、审计日志、管理员审批等企业级风控手段，防止 AI 误操作导致数据泄露。</p>
+          </div>
+          <div class="security-tier tier-system">
+            <div class="tier-label">系统级隔离</div>
+            <div class="tier-products">小艺Claw · miclaw</div>
+            <p>鸿蒙微内核 / 澎湃OS 底层安全隔离，端侧大模型处理隐私数据，不上传云端。</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="insight-card">
+        <div class="insight-icon">☁️</div>
+        <h3>部署方式对比</h3>
+        <div class="insight-body">
+          <div class="deploy-row">
+            <div class="deploy-type local">本地派</div>
+            <div class="deploy-detail">
+              <strong>QClaw · Loomy · miclaw · 小艺Claw</strong>
+              <ul>
+                <li>✅ 数据在本地处理，隐私性好</li>
+                <li>✅ 可直接操控本地文件</li>
+                <li>⚠️ 依赖本地算力，需保持设备开机</li>
+              </ul>
+            </div>
+          </div>
+          <div class="deploy-row">
+            <div class="deploy-type cloud">云端/混合派</div>
+            <div class="deploy-detail">
+              <strong>悟空 · ArkClaw · Kimi Claw</strong>
+              <ul>
+                <li>✅ 算力在云端，适合超大规模任务</li>
+                <li>✅ 免部署，打开网页即用</li>
+                <li>⚠️ 无法访问私有本地数据</li>
+                <li>⚠️ 对企业网络环境有要求</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="insight-card full-width">
+        <div class="insight-icon">🎯</div>
+        <h3>快速选型矩阵</h3>
+        <div class="selector-matrix">
+          <div class="matrix-row header-row">
+            <div>你的场景</div>
+            <div>推荐产品</div>
+            <div>理由</div>
+          </div>
+          <div class="matrix-row">
+            <div>🏠 个人日常 + 微信用户</div>
+            <div class="rec-product">QClaw</div>
+            <div>微信遥控电脑，三步极简，零配置</div>
+          </div>
+          <div class="matrix-row">
+            <div>🏢 中大型企业 + 数据安全优先</div>
+            <div class="rec-product">悟空</div>
+            <div>六层安全体系，阿里内部最佳实践</div>
+          </div>
+          <div class="matrix-row">
+            <div>👥 企业团队 + 企业微信用户</div>
+            <div class="rec-product">WorkBuddy</div>
+            <div>企微深度集成，多员工协作任务分发</div>
+          </div>
+          <div class="matrix-row">
+            <div>✈️ 飞书重度用户 + 互联网团队</div>
+            <div class="rec-product">ArkClaw</div>
+            <div>免部署，飞书文档/表格/日程深度整合</div>
+          </div>
+          <div class="matrix-row">
+            <div>📱 小米手机 + 生活自动化</div>
+            <div class="rec-product">miclaw</div>
+            <div>系统级调用，跨应用自动化</div>
+          </div>
+          <div class="matrix-row">
+            <div>💻 鸿蒙多设备 + 多端协同</div>
+            <div class="rec-product">小艺Claw</div>
+            <div>手机发起任务，PC执行，长时记忆</div>
+          </div>
+          <div class="matrix-row">
+            <div>📚 研究员/律师 + 海量文档处理</div>
+            <div class="rec-product">Kimi Claw</div>
+            <div>超长上下文，一次性阅读数百份文档</div>
+          </div>
+          <div class="matrix-row">
+            <div>🎨 追求个性化 + 职场白领</div>
+            <div class="rec-product">Loomy</div>
+            <div>可自定义性格，AstronClaw架构响应极快</div>
+          </div>
+          <div class="matrix-row">
+            <div>🤝 深圳中小企业数字化转型</div>
+            <div class="rec-product">ArkClaw / 悟空</div>
+            <div>国内大模型合规，数据隔离，避免境外模型风险</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="insight-card full-width">
+        <div class="insight-icon">⚠️</div>
+        <h3>避坑指南</h3>
+        <div class="pitfall-grid">
+          <div class="pitfall-item">
+            <div class="pitfall-num">01</div>
+            <h4>本地 vs 云端部署差异</h4>
+            <p>本地产品（QClaw、Loomy、miclaw、小艺）可直接操控本地文件，但需保持电脑/手机开机；云端产品（悟空、ArkClaw）无需本地算力，但无法访问私有数据。</p>
+          </div>
+          <div class="pitfall-item">
+            <div class="pitfall-num">02</div>
+            <h4>合规选型要点</h4>
+            <p>企业级场景优先选择原生支持国内大模型且具备数据隔离能力的产品（如 ArkClaw、悟空），避免使用依赖境外模型的开源衍生版，防范合规风险。</p>
+          </div>
+          <div class="pitfall-item">
+            <div class="pitfall-num">03</div>
+            <h4>腾讯双产品线策略</h4>
+            <p>WorkBuddy 面向企业，功能强大但配置稍复杂；QClaw 面向个人，主打"下载-安装-扫码"三步极简体验。不要混用，按场景选择。</p>
+          </div>
+          <div class="pitfall-item">
+            <div class="pitfall-num">04</div>
+            <h4>ArkClaw 的云端限制</h4>
+            <p>字节的云端解决方案解决了 OpenClaw 本地部署对硬件和网络的要求，但无法访问本地文件系统，不适合需要处理本地私有数据的场景。</p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+</main>
+
+<!-- ===== MODAL ===== -->
+<div class="modal-overlay" id="modalOverlay">
+  <div class="modal" id="modal">
+    <button class="modal-close" id="modalClose">✕</button>
+    <div id="modalContent"></div>
+  </div>
+</div>
+
+<!-- ===== FOOTER ===== -->
+<footer class="footer">
+  <p>🦀 Claw 横评 2026 · 基于公开资料及实测整理 · 数据截至 2026年3月</p>
+</footer>
+
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
